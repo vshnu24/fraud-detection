@@ -31,6 +31,7 @@ df = pd.read_csv(
 
 # 3. Select features and target
 X = df.drop(columns=["isFraud", "isFlaggedFraud"])
+X = pd.get_dummies(X, columns=["type"], dtype=np.uint8)
 y = df["isFraud"]
 
 # 4. Chronological train-test split
