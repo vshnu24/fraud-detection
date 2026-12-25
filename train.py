@@ -105,7 +105,7 @@ sns.heatmap(
 
 plt.xlabel("Predicted")
 plt.ylabel("Actual")
-plt.title("PaySim Fraud Detection")
+plt.title("PaySim Fraud Detection  ")
 plt.tight_layout()
 
 plt.savefig("outputs/confusion_matrix.png")
